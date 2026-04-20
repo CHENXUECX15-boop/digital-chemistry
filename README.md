@@ -1,4 +1,4 @@
-# digital-chemistry
+# digital-chemistry - I
 digital chemistry course - first homework
 
 ## Purpose
