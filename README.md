@@ -1,6 +1,5 @@
 # digital-chemistry
-digital chemistry course
-# Digital Chemistry – First homework
+digital chemistry course - first homework
 
 ## Purpose
 
